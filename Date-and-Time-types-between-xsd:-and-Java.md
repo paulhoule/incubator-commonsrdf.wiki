@@ -14,4 +14,5 @@ xsd schema type | Java w/ TZ | Java w/o TZ
 
 Note some sources are
 
+[JDK 8 java.time docmentation](https://docs.oracle.com/javase/8/docs/api/java/time/package-summary.html)
 [XML Schema Part 2: Datatypes](http://www.w3.org/TR/xmlschema-2/)
