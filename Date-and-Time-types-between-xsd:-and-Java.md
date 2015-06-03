@@ -14,4 +14,4 @@ xsd schema type | Java w/ TZ | Java w/o TZ
 
 Note some sources are
 
-[http://www.w3.org/TR/xmlschema-2/](XML Schema Part 2: Datatypes)
+[XML Schema Part 2: Datatypes](http://www.w3.org/TR/xmlschema-2/)
