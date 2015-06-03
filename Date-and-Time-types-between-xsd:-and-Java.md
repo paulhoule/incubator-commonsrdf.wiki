@@ -4,3 +4,4 @@ xsd schema type | Java w/ TZ | Java w/o TZ
 ----------------|------------|------------
  xsd:dateTime | OffsetDateTime| LocalDateTime 
  xsd:date     | | LocalDate
+ xsd:Time | OffsetTime | LocalTime
