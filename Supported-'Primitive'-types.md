@@ -1,0 +1,15 @@
+```
+String
+Long
+Integer
+Short
+Byte
+BigInteger
+BigDecimal
+Boolean                          
+OffsetDateTime
+LocalDateTime
+LocalDate
+LocalTime
+OffsetTime
+```
